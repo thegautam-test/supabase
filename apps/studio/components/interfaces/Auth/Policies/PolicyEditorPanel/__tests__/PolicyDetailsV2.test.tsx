@@ -7,6 +7,7 @@ import { useTablesQuery } from 'data/tables/tables-query'
 import { useAsyncCheckPermissions } from 'hooks/misc/useCheckPermissions'
 import { useSelectedProjectQuery } from 'hooks/misc/useSelectedProject'
 import { customRender } from 'tests/lib/custom-render'
+import { Form_Shadcn_ } from 'ui'
 import { PolicyDetailsV2 } from '../PolicyDetailsV2'
 
 vi.mock('hooks/misc/useSelectedProject', () => ({
@@ -45,13 +46,15 @@ const TestHarness = ({ authContext }: { authContext: 'database' | 'realtime' }) 
   const form = useForm<PolicyFormValues>({ defaultValues })
 
   return (
-    <PolicyDetailsV2
-      schema="public"
-      isEditing={false}
-      form={form}
-      authContext={authContext}
-      onUpdateCommand={() => undefined}
-    />
+    <Form_Shadcn_ {...form}>
+      <PolicyDetailsV2
+        schema="public"
+        isEditing={false}
+        form={form}
+        authContext={authContext}
+        onUpdateCommand={() => undefined}
+      />
+    </Form_Shadcn_>
   )
 }
 
