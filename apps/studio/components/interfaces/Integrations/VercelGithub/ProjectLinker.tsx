@@ -195,7 +195,7 @@ const ProjectLinker = ({
         ) : (
           <div className="flex justify-center gap-0 w-full relative">
             <Panel>
-              <div className="bg-white shadow border rounded p-1 w-12 h-12 flex justify-center items-center">
+              <div className="bg-background shadow border rounded p-1 w-12 h-12 flex justify-center items-center">
                 <img src={`${BASE_PATH}/img/supabase-logo.svg`} alt="Supabase" className="w-6" />
               </div>
 
@@ -213,7 +213,7 @@ const ProjectLinker = ({
                   return (
                     <div className={cn('w-full flex items-center justify-between')}>
                       <div className="flex items-center gap-x-2">
-                        <div className="bg-white shadow border rounded p-1 w-6 h-6 flex justify-center items-center">
+                        <div className="bg-background shadow border rounded p-1 w-6 h-6 flex justify-center items-center">
                           <img
                             src={`${BASE_PATH}/img/supabase-logo.svg`}
                             alt="Supabase"
@@ -245,7 +245,7 @@ const ProjectLinker = ({
                       }
                     >
                       <div className="flex items-center gap-x-2">
-                        <div className="bg-white shadow border rounded p-1 w-6 h-6 flex justify-center items-center">
+                        <div className="bg-background shadow border rounded p-1 w-6 h-6 flex justify-center items-center">
                           <img
                             src={`${BASE_PATH}/img/supabase-logo.svg`}
                             alt="Supabase"
