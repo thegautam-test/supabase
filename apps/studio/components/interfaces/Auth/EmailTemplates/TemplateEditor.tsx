@@ -335,7 +335,7 @@ export const TemplateEditor = ({ template }: TemplateEditorProps) => {
               ) : (
                 <>
                   <iframe
-                    className="!mb-0 mt-0 overflow-hidden h-96 w-full rounded-md border bg-white"
+                    className="!mb-0 mt-0 overflow-hidden h-96 w-full rounded-md border bg-background"
                     title={id}
                     srcDoc={bodyValue}
                     sandbox="allow-scripts allow-forms"
